@@ -14,8 +14,7 @@ I'm a final-year electrical and electronics engineering student at Istanbul Tech
 - [HQC on a RISC-V SoC](https://github.com/bozarslan33/hqc-riscv-soc) – thesis, overview only
 - [FIR filter and interrupt manager on a RISC-V microcontroller](https://github.com/bozarslan33/ubee-fir-and-interrupts)
 - [Verilog designs for Vivado](https://github.com/bozarslan33/verilog-vivado-designs)
-
-ECG arrhythmia classification is coming soon.
+- [ECG arrhythmia classification](https://github.com/bozarslan33/ecg-arrhythmia-classification) – compares eight classical models with an MLP, 1D-CNN and LSTM on MIT-BIH heartbeats
 
 ## Tools
 
